@@ -1,0 +1,93 @@
+h1 {
+  color: silver;
+  font-family: copperplate;
+ background-color: rgb(115, 113, 113);;
+  line-height: normal;
+  text-align: center
+}
+
+h2 {
+  color: silver;
+  font-family: copperplate;
+  background-color: rgb(115, 113, 113);
+  text-align: center
+}
+
+h3 {
+  color: silver;
+  font-family: copperplate;
+  background-color: rgb(115, 113, 113);
+  text-align: center
+}
+
+body {
+  background-color: rgb(78, 80, 81);
+  font-family: papyrus;
+}
+a {
+  text-decoration: none;
+}
+.container {
+  background-color: rgb(115, 136, 132);
+  width: 1000px;
+  margin: 40px auto;
+  text-align: center;
+  border-radius: 5%;
+}
+.card {
+  background-color: cadetblue;
+  text-align: center;
+  width: 500px;
+  margin: 0 auto;
+  padding: 50px;
+  border: 1px solid lightblue;
+  border-radius: 5%
+}
+#profile_pic {
+  border-radius: 50%;
+  margin: 0 auto
+}
+
+
+form {
+  text-align: center
+}
+
+.list-inline >li {
+  display: inline-block;
+  padding 0px 20px
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0px
+}
+
+i {
+  color: silver;
+  font-size: 50px;
+}
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
+
+.btn {
+  text-decoration: none;
+  color: silver;
+  font-family: 'Roboto Condensed';
+}
